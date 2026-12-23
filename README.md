@@ -1,3 +1,13 @@
+## Project retired / unmaintained
+
+This project is no longer maintained. No further updates or security fixes are planned.
+
+The legacy build and test tools are no longer maintained here.
+
+For a single axis, scale a coordinate around an origin with origin + (value - origin) * scale.
+
+---
+
 # get-single-axis-scale-from-info
 
 Calculate the size and position of scaling on a single axis from anywhere on that axis. This works for any system that calculates from the top or left, like your browser's dom!
